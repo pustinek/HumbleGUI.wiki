@@ -1,13 +1,13 @@
 # Items
 Items are defined in _items_ folder
 
-### Item commands
+## Item commands
 Item can have unlimited commands, with the same action ex. left_click.
 Command is made from 3 parts. **action : command_type command_text**
 - **action** is the click type (left_click, right_click, right_shift_click, etc.)
 - **command_type** type of command (run command, message player, close GUI, open GUI, etc.)
 - **command_text** text that will be used in the command
-
+#####
 
 
 

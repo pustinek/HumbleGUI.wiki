@@ -10,6 +10,8 @@ Command is made from 3 parts. **action : command_type command_text**
 
 
 
+
+
 ### Item config
 ```
 # settings are used to enhance the items, with prefixes and variables

@@ -1,7 +1,9 @@
 # Items
 Items are defined in _items_ folder
 
-### Example of config
+### Item commands
+
+### Item config
 ```
 # settings are used to enhance the items, with prefixes and variables
 settings:

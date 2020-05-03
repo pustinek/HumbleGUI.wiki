@@ -2,6 +2,10 @@
 Items are defined in _items_ folder
 
 ### Item commands
+Item can have unlimited commands, with the same action ex. left_click.
+Command is made from 3 parts. **action : command_type command_text**
+
+
 
 ### Item config
 ```
